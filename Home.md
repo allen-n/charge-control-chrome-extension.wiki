@@ -5,6 +5,8 @@ You'll find step-by-step instructions on how to get up and running with the exte
 *Coming Soon: Contributor Documentation*
 
 ## Getting Started (Detailed Instructions).
+_Note: As of the most recent update Gosund outlets have had their IFTT integration disabled, but any othe IFTT enabled outlet should still work_
+
 1.  Getting the smart outlets: I'm using [Smart Plug, Gosund Mini WiFi Outlet](https://smile.amazon.com/gp/product/B079MFTYMV/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1). But any smart plug that can interact with [IFTT](https://ifttt.com/) should work. The rest of this walkthrough will assume you're using these outlets, but the steps should be easily transferrable if you aren't.
 2. [Log in](https://ifttt.com/) or [create](https://ifttt.com/join) an IFTT account.
 3. [Create your applet](https://ifttt.com/create). You should see "If _This_ then _that_ on the screen.
