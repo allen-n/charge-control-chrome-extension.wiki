@@ -5,14 +5,14 @@ You'll find step-by-step instructions on how to get up and running with the exte
 *Coming Soon: Contributor Documentation*
 
 ## Getting Started (Detailed Instructions).
-_Note: As of the most recent update Gosund outlets have had their IFTT integration disabled, but any othe IFTT enabled outlet should still work_
+_Note: As of the most recent update Gosund outlets have had their SmartLife IFTT integration disabled, but any other IFTT enabled outlet should still work. *You can use the Brilliant Smart app & IFTT integration with Gosund outlets*._
 
 1.  Getting the smart outlets: I'm using [Smart Plug, Gosund Mini WiFi Outlet](https://smile.amazon.com/gp/product/B079MFTYMV/ref=ppx_yo_dt_b_asin_title_o03_s00?ie=UTF8&psc=1). But any smart plug that can interact with [IFTT](https://ifttt.com/) should work. The rest of this walkthrough will assume you're using these outlets, but the steps should be easily transferrable if you aren't.
 2. [Log in](https://ifttt.com/) or [create](https://ifttt.com/join) an IFTT account.
 3. [Create your applet](https://ifttt.com/create). You should see "If _This_ then _that_ on the screen.
 4. Click _This_ and search for "webhooks". Click it, then click "receive web request". Then you'll want to give it a name, something like "outlet_off" will do. Just don't put blank spaces like " " in the name! ![Outlet Off Webhook Image](https://i.imgur.com/4WTPJX9.jpg)
 5. Now select _that_. ![Select That Image](https://i.imgur.com/sYcRqpY.jpg)
-6. Search for your smart outlet developer. For GoSund, search for "smart life".![Smart Life Logo](https://i.imgur.com/O02XM9A.jpg)
+6. Search for your smart outlet developer. For GoSund, search for "smart life". *Update: Use the Brilliant Smart app, SmartLife is no longer supported for Gosund outlets.*![Smart Life Logo](https://i.imgur.com/O02XM9A.jpg)
 5. Log in with your GoSund account, and select the off event (you'll do "on" for the second event). ![On/Off Events Image](https://i.imgur.com/y0qSfew.jpg)
 6. Select the outlet you want to control from the menu, create the event, uncheck "Receive notifications when this applet runs, and click finish. ![Select Outlet Image](https://i.imgur.com/00r6r03.jpg)
 7. Repeat steps 3-6, but this time naming the event something along the lines of "outlet_on" in step 4, and selecting the off event in step 5. You now have your two event names!
